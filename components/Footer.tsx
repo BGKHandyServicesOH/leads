@@ -190,7 +190,7 @@ export default function Footer() {
             </div>
             <div>
               <p className="font-semibold text-white mb-1">Certifications</p>
-              <p>✓ BBB Accredited</p>
+              <p>✓ BBB Accredited since 2023</p>
               <p>✓ Fully Licensed</p>
               <p>✓ Insured & Bonded</p>
             </div>
